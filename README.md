@@ -59,7 +59,9 @@ Production is each project's own (Railway, Render); GPU work is on Modal.
   already shows more is left alone. "Restore Sessions" (palette;
   `rex/restore.lua`) offers the last five saved sets by hand.
 - `agents/skills/` holds the skills every project shares, each linked into
-  `~/.claude/skills` and `~/.agents/skills`: `handoff` (with `bin/handoff`).
+  `~/.claude/skills` and `~/.agents/skills`: `handoff` (with `bin/handoff`),
+  and `grilling` with its `/grill-me` trigger, copied from
+  github.com/mattpocock/skills (MIT; its `LICENSE` kept beside each).
 - `gate/` is the gate runner (its own `README.md`; `gate/bin/gate`): a
   project's split gate and the workbench, each part on an exe.dev VM that
   rigd's `Fleet` leases. A project's `.gate.json` says what is its own.
